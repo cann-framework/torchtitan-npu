@@ -79,6 +79,8 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../cpu_offload/">CPU Offload - 权重与梯度 CPU 常驻，优化器状态可选 CPU/NPU 驻留面</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../deepep/">DeepEP</a>
+                  </li>
                   <li class="toctree-l1"><a class="reference internal" href="../deepseek_sft/">DeepSeek V4 系列 SFT</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../deepseek_v4_1_graph_trainer/">DeepSeek-V4.1 GraphTrainer 编译路径适配</a>
@@ -140,6 +142,8 @@
                   <li class="toctree-l1"><a class="reference internal" href="../hmc_megamoe/">HyperMulticore MegaMoE 安装说明</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../low_precision_training/">低精度训练</a>
+                  </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../moonep/">MoonEP</a>
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../mtp/">DeepSeek-V4 MTP</a>
                   </li>
@@ -307,7 +311,7 @@ bash scripts/run_train_multinodes.sh
 </tr>
 <tr>
 <td>注意力</td>
-<td>逐文档 CP，CSA query 分块 128，滑动窗口仅处理有效 query 行。</td>
+<td>逐文档 CP，CSA 默认按 128 个 query 分块，滑动窗口仅处理有效 query 行。可在模型 override 中<a href="../../torchtitan_npu/override/README.md#a3-pypto-csa">启用 PyPTO CSA</a>。</td>
 </tr>
 <tr>
 <td>激活与优化器</td>
